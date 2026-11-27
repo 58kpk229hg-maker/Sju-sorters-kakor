@@ -1,0 +1,175 @@
+/* Grundläggande stil och inställningarför hela sidan */
+body {
+    background-color: #F3DDE3;
+    color: #654735;
+    font-family: Arial, sans–serif;
+}
+header {
+    background-color: #E8BFCB;
+    color: #654735;
+    text-align: center;
+    padding: 40px 20px;
+    border-radius: 12px;
+
+}
+header h1 {
+    font-family: Georgia, serif;
+    font-size: 42px;
+    margin-bottom: 10px;
+}
+nav {
+    background-color: #FAF0F2;
+    padding: 15px 0;
+    text-align: center;
+    border-radius: 12px;
+    margin: 15px 0 25px;
+}
+nav a {
+    color: #79513E;
+    text-decoration: none;
+    margin: 0 12px;
+    font-weight: bold;
+}
+nav a:hover {
+    color: #B45F7A;
+    text-decoration: underline;
+}
+ul {
+    list-style-type: none;
+    padding: 0;
+}
+main {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 20px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    align-items: start;
+}
+/* Introduktionen får ta hela sidans bredd */
+main > section {
+    grid-column: 1 / -1;
+    background-color: #FAF0F2;
+    padding: 25px;
+    border-radius: 15px;
+}
+/* Varje recept får ett eget kort */
+main > article {
+    background-color: #FAF0F2;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 3px 10px rgba(101, 71, 53, 0.12);
+}
+/* Bilderna anpassas efter receptkortet */
+main > article img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+/* Lite luft mellan ingredienserna */
+article ul {
+    list-style-type: disc;
+    padding-left: 20px;
+}
+article ol {
+    padding-left: 22px;
+}
+/* Rubrikerna får en klassisk och varm stil */
+h1, h2, h3 {
+    font-family: Georgia, serif;
+    color: #79513E;
+}
+h2 {
+    font-size: 20px;
+    margin-top: 25px;
+}
+/* Brödtexten blir luftigare och lättare att läsa */
+p {
+    font-size: 16px;
+    line-height: 1.7;
+}
+/* ingredienserna och instruktionerna får bättre läsbarhet */
+/* Anpassning av layouten för mobila enheter */
+article li {
+    line-height: 1.7;
+    margin-bottom: 5px;
+}
+article {
+    line-height: 1.6;
+}
+article h2 {
+    border-bottom: 2px solid #E8BFCB;
+    padding-bottom: 10px;
+}
+article h3 {
+    margin-top: 20px;
+    margin-bottom: 8px;
+}
+article p {
+    margin-bottom: 15px;
+}
+@media (max-width: 700px) {
+    main {
+        grid-template-columns: 1fr;
+        padding: 12px;
+    }
+}
+/* Sidfoten får en tydlig avslutning */
+footer {
+    background-color: #E8BFCB;
+    color: #654735;
+    text-align: center;
+    padding: 25px;
+    margin-top: 30px;
+    border-radius: 12px;
+}
+/* Länkarna i sidfoten får en mer subtil stil */
+footer a {
+    color:#654735;
+    font-weight: bold;
+    text-decoration: none;
+}
+footer a:hover {
+    color: #A34F6B;
+    text-decoration: underline;
+}
+/* Headern får en dekorativ bakgrundsbild som täcker hela området */
+header {
+    background-image: url("bilder/spetsbanner.jpg");
+    background-size: 100% 100%;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 400px;
+    box-sizing: border-box;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+/* Tydlig markering när länkar nås med tangetbord */
+a:focus-visible {
+    outline: 3px solid #A34F6B;
+    outline-offset: 4px;
+    border-radius: 3px;
+}
+/* Alla receptbilder får samma storlek samt rundade hörn */
+article img {
+    display: block;
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin: 15px 0;
+}
+/* Bildkällor får en mindre och mer subtil stil */
+.bildkalla {
+    font-size: 12px;
+    font-style: italic;
+    text-align: center;
+    color: #79513E;
+    margin-top: 5px;
+}
